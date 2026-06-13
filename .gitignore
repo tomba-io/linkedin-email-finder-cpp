@@ -1,0 +1,10 @@
+# secrets
+.env
+
+# VHS demo
+docs/demo.gif
+
+# C++
+/lef
+*.o
+a.out
